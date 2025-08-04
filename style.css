@@ -1,0 +1,53 @@
+body {
+    background-color: cadetblue;
+    font-family: "Poppins";
+}
+
+body h1 {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+#task {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#task input {
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    font-size: 1.3rem;
+    box-shadow: 10px 5px 5px rgb(23, 87, 83);
+    border: none;
+    outline: none;     
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: rgb(140, 235, 238);
+    transition: background-color 1s;
+}
+
+ul {
+    margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+li {
+    font-size: 2rem;
+    font-weight: 500;
+    padding: 0.5rem;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.8rem; 
+  margin-left: 30px;
+}
